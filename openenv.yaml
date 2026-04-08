@@ -1,0 +1,3 @@
+name: openenv-work-sim
+version: 3.0
+entry_point: inference.py
